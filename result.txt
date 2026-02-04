@@ -1,0 +1,4 @@
+Voice Comparison Result
+-----------------------
+Similarity Score: 1.0
+Conclusion: Very High Similarity (Same Speaker)
